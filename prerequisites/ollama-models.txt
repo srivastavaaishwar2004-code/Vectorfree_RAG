@@ -1,0 +1,7 @@
+# Required local Ollama model
+qwen2-math:7b
+
+# Useful commands
+ollama pull qwen2-math:7b
+ollama list
+ollama serve

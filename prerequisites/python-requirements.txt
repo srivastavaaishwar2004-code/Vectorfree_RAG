@@ -1,0 +1,4 @@
+requests
+pdftext
+sentence-transformers
+marker-pdf

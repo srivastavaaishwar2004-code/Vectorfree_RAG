@@ -42,6 +42,7 @@ query_pipeline.py      query: question -> structured response
 evaluator.py           LLM-as-judge evaluation
 eval_questions.json    sample evaluation questions
 requirements.txt       Python dependencies
+prerequisites/         setup notes for Python, Ollama, and reranker
 
 research_papers/       local input PDFs, ignored by git
 parsed_md_output/      generated Markdown, ignored by git
@@ -62,6 +63,8 @@ db/                    generated indexes and tracker, ignored by git
 | Tracker        | MD5 JSON tracker         |
 
 ## Setup
+
+See `prerequisites/` for the full setup checklist, model list, and Windows helper script.
 
 Create and activate a Python environment, then install dependencies:
 
