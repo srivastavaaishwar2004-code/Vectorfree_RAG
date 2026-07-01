@@ -1,0 +1,25 @@
+# Local environments
+myenv/
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated/local RAG artifacts
+research_papers/
+parsed_md_output/
+tree_store/
+db/
+rag_chat_history.json
+eval_results.json
+eval_run.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

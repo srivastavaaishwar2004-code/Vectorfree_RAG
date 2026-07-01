@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What cooperative control algorithms are used for UAV swarm coordination?",
+    "source_paper": "e2coop"
+  },
+  {
+    "question": "How is energy efficiency achieved in multi-agent UAV systems?",
+    "source_paper": "e2coop"
+  },
+  {
+    "question": "What communication protocols are used between UAVs in a swarm?",
+    "source_paper": null
+  },
+  {
+    "question": "How do UAV swarms handle obstacle avoidance in dynamic environments?",
+    "source_paper": null
+  },
+  {
+    "question": "What are the main limitations of current multi-agent path planning algorithms?",
+    "source_paper": null
+  },
+  {
+    "question": "How is consensus achieved in distributed UAV control systems?",
+    "source_paper": null
+  },
+  {
+    "question": "What reward functions are used in reinforcement learning for UAV swarms?",
+    "source_paper": null
+  },
+  {
+    "question": "How do fault-tolerant mechanisms work in UAV formations?",
+    "source_paper": null
+  },
+  {
+    "question": "What simulation environments are used to evaluate UAV swarm algorithms?",
+    "source_paper": null
+  },
+  {
+    "question": "How is scalability addressed when increasing the number of UAVs in a swarm?",
+    "source_paper": null
+  }
+]
